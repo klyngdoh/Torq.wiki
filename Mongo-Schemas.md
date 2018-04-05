@@ -31,7 +31,11 @@
   trips: [tripSchema],
   renterId: Number,
   rating: Number,
-  comments: [commentSchema]
+  comments: [commentSchema],
+  location: {
+    type: { type: String }
+    , coordinates: []
+  }
 }
 ```
 
@@ -42,7 +46,11 @@
   renter: {_id: String, firstName: String, lastName: String, displayPicUrl:String},
   startDate: Date,
   endDate: Date,
-  carId: Number 
+  carId: Number,  
+  location: {
+    type: { type: String }
+    , coordinates: []
+  }
 }
 ```
 
