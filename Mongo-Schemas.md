@@ -1,4 +1,3 @@
-# Mongo Schemas
 
 ## User schema
 ```javascript
