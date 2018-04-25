@@ -18,6 +18,8 @@ All three sets of users will have different privileges. When a user (rentee) wis
 ## How to Torq
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/9LbVFmTKalc/0.jpg)](https://www.youtube.com/watch?v=9LbVFmTKalc)
 
+## Trello Project Management Link
+[Trello](https://trello.com/b/VNqFDdQ3/torq)
 
 ## Technology Stack
 ### Frontend
